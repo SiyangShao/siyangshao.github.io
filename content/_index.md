@@ -3,7 +3,7 @@ title: Home
 ---
 
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;margin-bottom:1.5rem;">
-  <img id="site-avatar" src="/images/image.jpeg" alt="Siyang Shao" style="max-width:200px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.15);user-select:none;-webkit-user-drag:none;" />
+  <img id="site-avatar" src="/images/anime.jpeg" alt="Siyang Shao" style="max-width:200px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.15);user-select:none;-webkit-user-drag:none;" />
   <div>
     <h1 style="margin:0 0 0.5rem 0;">Siyang Shao</h1>
   </div>
@@ -19,13 +19,12 @@ title: Home
 - <span id="ms-entry" style="user-select:none;">M.S. in Computer Science, Georgia Institute of Technology, Atlanta, United States, Aug 2025 – Dec 2026</span>
 - <span id="beng-entry" style="user-select:none;">B.Eng. in Computer Engineering, Nanyang Technological University, Singapore, Aug 2021 – Jun 2025</span>
 
-## Industry Experience
-- Software Engineer Intern, Tiktok, Recommendation Infra, San Jose, United States, May 2026 - Aug 2026
-- Software Engineer Intern, Jane Street, Core Infra, Hong Kong SAR, May 2025 – Jul 2025
-- Software Engineer Intern, TikTok, Video Infra, Singapore, Jan 2024 – May 2024
+## Experience
+- Member of Technical Staff, Etched Inference Team, California Bay Area, Starting at Jan 2027
+- Software Engineer Intern, Jane Street, Hong Kong, May 2025 – Jul 2025
 
 ## Open Source Contributions
-- [ServerlessLLM](https://github.com/ServerlessLLM/ServerlessLLM) | Maintainer & Core Contributor (600+ stars)
+- [ServerlessLLM](https://github.com/ServerlessLLM/ServerlessLLM) | Maintainer & Core Contributor (700+ stars)
 
 ## Competitions
 - [ICPC](https://icpc.global/ICPCID/B15T259WIX3C) (International Collegiate Programming Contest)
