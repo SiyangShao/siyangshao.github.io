@@ -19,7 +19,7 @@ title: Home
 - <span id="ms-entry" style="user-select:none;">M.S. in Computer Science, Georgia Institute of Technology, Atlanta, United States, Aug 2025 – Dec 2026</span>
 - <span id="beng-entry" style="user-select:none;">B.Eng. in Computer Engineering, Nanyang Technological University, Singapore, Aug 2021 – Jun 2025</span>
 
-## Experience
+## Selected Experience
 - Member of Technical Staff, Etched Inference Team, California Bay Area, Starting at Jan 2027
 - Software Engineer Intern, Jane Street, Hong Kong, May 2025 – Jul 2025
 
